@@ -288,8 +288,7 @@ gh skyline --user ParsaVictor --year 2026
 **Recent activity**
 
 <!-- ACTIVITY:START -->
-- ⬆️ Pushed 2 commits to [`ParsaVictor/portfolio`](https://github.com/ParsaVictor/portfolio) <sub>· 2026-11-12</sub>
-- ⬆️ Pushed 2 commits to [`ParsaVictor/ParsaVictor.github.io`](https://github.com/ParsaVictor/ParsaVictor.github.io) <sub>· 2026-11-12</sub>
+_No public activity yet._
 <!-- ACTIVITY:END -->
 
 **Latest releases**
